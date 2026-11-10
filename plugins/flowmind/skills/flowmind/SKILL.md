@@ -96,6 +96,10 @@ Rejected, because the outcome is a paragraph:
 --outcome "Found that production Supabase rejects every www sign-in callback and falls back to the apex domain, so Google and GitHub sign-in land on the home page signed out. Changed the web app so a signed-out CLI link goes to /login ..."
 ```
 
+### Suggest sharing
+
+Add `--suggest-share` only for a shipped outcome with an artifact link in `--artifact-url` (merged PR, release, deployed page, or published document) that a builder would want to show others. Never suggest routine, private, in-progress, failed, or security-sensitive work, or suggest just to pad. The flag only adds a hint in the review desk. The person decides; agents can never share.
+
 ## Log the user's own work
 
 Use `flowmind log` only when the user asks you to log work that they did themselves:
