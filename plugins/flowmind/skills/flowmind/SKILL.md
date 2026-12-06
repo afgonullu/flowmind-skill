@@ -13,7 +13,7 @@ Flowmind records what a builder ships, including work their agents do. Agents us
 
 Use this when the user says "set up Flowmind", "connect my projects to Flowmind", or similar.
 
-1. Check the CLI with `flowmind --version`. If it is missing or older than 0.3.0, run `npm install -g @flowmind/cli`.
+1. Check the CLI with `flowmind --version`. If it is missing or older than 0.3.0, check `node --version`: the CLI needs Node.js 22.20 or later on the 22 line, 24.5 or later on the 24 line, or Node 25 and newer. Then run `npm install -g @flowmind/cli`.
 2. Check sign-in with `flowmind auth status --json`. If `authenticated` is false, run `flowmind auth login --no-browser`, give the user the printed URL, and keep the command running while it waits (up to 5 minutes). The user approves in the browser.
 3. Install the skill and session hooks with `flowmind hooks install`. Tell the user that Codex runs new hooks only after they trust them once in `/hooks`. Claude Code runs them at its next session.
 4. Inventory the user's local work:
