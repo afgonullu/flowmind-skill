@@ -1,0 +1,16 @@
+{
+  "name": "flowmind",
+  "owner": {
+    "name": "Flowmind"
+  },
+  "metadata": {
+    "description": "Track completed agent work across projects with Flowmind."
+  },
+  "plugins": [
+    {
+      "name": "flowmind",
+      "source": "./plugins/flowmind",
+      "description": "Track what your coding agents finish across projects. Link repositories, record outcomes with evidence, and review the week in Flowmind."
+    }
+  ]
+}

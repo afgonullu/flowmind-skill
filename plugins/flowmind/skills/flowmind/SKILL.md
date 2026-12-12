@@ -1,8 +1,6 @@
 ---
 name: flowmind
 description: "Set up Flowmind for a builder's coding agents and log agent work to it with the flowmind CLI. Use when the user asks to set up, connect, or onboard Flowmind; to create or link Flowmind projects; to log or stage work in Flowmind; to check Flowmind progress; when you finish material work in a repository that has a .flowmind.json file; when you start or scaffold a new project or repository; or when you work in a repository that Flowmind reports as not linked. Skip generic time tracking that does not involve Flowmind."
-homepage: https://www.flowmind.pro/
-metadata: { "openclaw": { "emoji": "⏱️" } }
 ---
 
 # Flowmind
@@ -17,7 +15,7 @@ Use this when the user says "set up Flowmind", "connect my projects to Flowmind"
 
 1. Check the CLI with `flowmind --version`. If it is missing or older than 0.3.0, check `node --version`: the CLI needs Node.js 22.20 or later on the 22 line, 24.5 or later on the 24 line, or Node 25 and newer. Then run `npm install -g @flowmind/cli`.
 2. Check sign-in with `flowmind auth status --json`. If `authenticated` is false, run `flowmind auth login --no-browser`, give the user the printed URL, and keep the command running while it waits (up to 5 minutes). The user approves in the browser.
-3. If the user wants automatic time recording, explain which clients will change. After approval, use `flowmind hooks install --agent codex` or `flowmind hooks install --agent claude` for the chosen client. If the Codex plugin already provides this skill, add `--hooks-only` when listed by `flowmind hooks install --help` (CLI 0.3.16 or later). Otherwise explain the risk of a second skill copy and wait for an upgrade. Verify the hooks line in `flowmind hooks status`. With the Codex plugin, `codex: absent` can mean only the standalone copy is absent. Check for `codex hooks: installed` and confirm the plugin with `codex plugin list --marketplace flowmind`. Do not reinstall the standalone skill to fix that message. Codex runs new hooks only after the user trusts them once in `/hooks`. Claude Code runs them at its next session. Other agents must use observed times.
+3. If the user wants automatic time recording, explain which clients will change. After approval, use `flowmind hooks install --agent codex` or `flowmind hooks install --agent claude` for the chosen client. If the Codex plugin already provides this skill, add `--hooks-only` when listed by `flowmind hooks install --help` (CLI 0.3.17 or later). Otherwise explain the risk of a second skill copy and wait for an upgrade. Verify the hooks line in `flowmind hooks status`. With the Codex plugin, `codex: absent` can mean only the standalone copy is absent. Check for `codex hooks: installed` and confirm the plugin with `codex plugin list --marketplace flowmind`. Do not reinstall the standalone skill to fix that message. Codex runs new hooks only after the user trusts them once in `/hooks`. Claude Code runs them at its next session. Other agents must use observed times.
 4. Ask which folders the user wants to include.
    - Run `flowmind link --scan <dir...> --json` only over folders the user named or approved. Read each README or package manifest only far enough to name and describe the project.
    - Read existing Flowmind projects with `flowmind projects --json`.

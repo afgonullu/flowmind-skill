@@ -6,10 +6,11 @@ Track work across projects without reading every agent transcript. Ask “Which 
 
 If the CLI already installed a standalone skill in Codex, skip the Codex plugin. The hooks-only option leaves existing skills in place.
 
-In Claude Code, run this command to install from GitHub.
+Install from GitHub for Claude Code with these terminal commands.
 
-```text
-/plugin install flowmind --marketplace afgonullu/flowmind-skill
+```sh
+claude plugin marketplace add afgonullu/flowmind-skill
+claude plugin install flowmind@flowmind
 ```
 
 Install the plugin and ask your agent to set up Flowmind. You need a Flowmind account, a local terminal and Node.js 22.20 or later on 22, 24.5 or later on 24, or Node 25 or newer. The plugin supplies instructions. It contains no executable hooks, bundled CLI or hosted connector.
@@ -21,7 +22,7 @@ flowmind hooks install
 flowmind hooks status
 ```
 
-If you installed the Codex plugin, the plugin already supplies the skill. With CLI 0.3.16 or later, use `flowmind hooks install --agent codex --hooks-only` instead of the general hooks command to avoid a second copy. Check `flowmind hooks install --help` for the option before using it. On earlier versions, choose the standard CLI setup on its own or wait to enable timing.
+If you installed the Codex plugin, the plugin already supplies the skill. With CLI 0.3.17 or later, use `flowmind hooks install --agent codex --hooks-only` instead of the general hooks command to avoid a second copy. Check `flowmind hooks install --help` for the option before using it. On earlier versions, choose the standard CLI setup on its own or wait to enable timing.
 
 Approve sign-in in your browser. The hooks command changes local Codex and Claude Code settings and installs the skill where needed. Trust new Codex hooks in `/hooks`. Restart Claude Code to load its hooks. Other agents can use the CLI with observed timings, but do not get automatic time measurement. Skip hook installation if you do not use either supported client.
 

@@ -49,7 +49,7 @@ flowmind hooks install
 flowmind hooks status
 ```
 
-If you installed the Codex plugin, the plugin already supplies the skill. With CLI 0.3.16 or later, use `flowmind hooks install --agent codex --hooks-only` instead of the general hooks command to avoid a second copy. Check `flowmind hooks install --help` for the option before using it. On earlier versions, choose the standard CLI setup on its own or wait to enable timing.
+If you installed the Codex plugin, the plugin already supplies the skill. With CLI 0.3.17 or later, use `flowmind hooks install --agent codex --hooks-only` instead of the general hooks command to avoid a second copy. Check `flowmind hooks install --help` for the option before using it. On earlier versions, choose the standard CLI setup on its own or wait to enable timing.
 
 `flowmind hooks install` copies the same skill to Codex (`~/.agents/skills`). In Claude Code, from `@flowmind/cli` 0.3.2, it detects this plugin when it is installed and enabled, and leaves the skill to it, so the skill loads once. It still adds the hooks. Codex runs new hooks only after you trust them once in `/hooks`.
 
