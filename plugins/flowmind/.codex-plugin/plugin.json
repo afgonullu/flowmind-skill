@@ -1,0 +1,50 @@
+{
+  "name": "flowmind",
+  "version": "0.3.16",
+  "description": "Track what your coding agents finish across projects. Link repositories, record outcomes with evidence, and review the week in Flowmind.",
+  "author": {
+    "name": "Flowmind",
+    "url": "https://www.flowmind.pro"
+  },
+  "homepage": "https://www.flowmind.pro/agents",
+  "repository": "https://github.com/afgonullu/flowmind-skill",
+  "license": "MIT",
+  "keywords": [
+    "flowmind",
+    "agent-skill",
+    "ai-agents",
+    "coding-agents",
+    "codex",
+    "claude-code",
+    "openclaw",
+    "work-log",
+    "time-tracking",
+    "productivity",
+    "developer-tools"
+  ],
+  "skills": "./skills/",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Flowmind",
+    "shortDescription": "Track agent work by project",
+    "longDescription": "See what your coding agents shipped this week and find the link that proves it. Group repositories by project, record completed work and review outcomes in Flowmind. Agent time stays separate from your own. You approve new entries by default and can enable automatic approval in Flowmind. This desktop skill needs local repository access, the Flowmind CLI and an account. Recording agent time automatically requires session hooks. It does not show live commands.",
+    "developerName": "Flowmind",
+    "category": "Productivity",
+    "capabilities": [
+      "Link repositories to projects",
+      "Record completed agent work",
+      "Review project progress"
+    ],
+    "websiteURL": "https://www.flowmind.pro/agents",
+    "supportURL": "https://www.flowmind.pro/faq",
+    "privacyPolicyURL": "https://www.flowmind.pro/privacy",
+    "termsOfServiceURL": "https://www.flowmind.pro/terms",
+    "defaultPrompt": [
+      "Set up Flowmind for the projects I choose.",
+      "Show me which repositories are linked to each Flowmind project.",
+      "Summarize what my agents finished across projects this week using Flowmind."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

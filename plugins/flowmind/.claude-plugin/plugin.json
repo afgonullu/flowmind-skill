@@ -1,7 +1,7 @@
 {
   "name": "flowmind",
-  "version": "0.3.15",
-  "description": "Flowmind agent skill: your coding agent links your projects and stages its finished work, with the outcome and the link that proves it, for your approval.",
+  "version": "0.3.16",
+  "description": "Track what your coding agents finish across projects. Link repositories, record outcomes with evidence, and review the week in Flowmind.",
   "author": {
     "name": "Flowmind",
     "url": "https://www.flowmind.pro"

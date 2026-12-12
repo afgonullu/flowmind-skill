@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "flowmind",
+  "version": "0.3.16",
+  "description": "Track what your coding agents finish across projects. Link repositories, record outcomes with evidence, and review the week in Flowmind.",
+  "author": {
+    "name": "Flowmind",
+    "url": "https://www.flowmind.pro"
+  },
+  "homepage": "https://www.flowmind.pro/agents",
+  "repository": "https://github.com/afgonullu/flowmind-skill",
+  "license": "MIT",
+  "keywords": [
+    "flowmind",
+    "agent-skill",
+    "ai-agents",
+    "coding-agents",
+    "codex",
+    "claude-code",
+    "openclaw",
+    "work-log",
+    "time-tracking",
+    "productivity",
+    "developer-tools"
+  ],
+  "displayName": "Flowmind",
+  "suggestedPrompts": [
+    "Set up Flowmind for the projects I choose.",
+    "Show me which repositories are linked to each Flowmind project.",
+    "Summarize what my agents finished across projects this week using Flowmind."
+  ],
+  "logo": "assets/icon.png"
+}
